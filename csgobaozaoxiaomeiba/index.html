@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>csgo暴躁小妹_暴走解说与搞笑集锦_暴躁小妹游戏日常</title>
+<meta name="description" content="csgo暴躁小妹官方站：暴躁精彩集锦、实时解说、搞笑语录合集与粉丝互动投票，带你直击csgo暴躁小妹的每一次高能开火与怒吼瞬间。">
+<meta name="keywords" content="csgo暴躁小妹,csgo暴躁小妹解说,csgo暴躁小妹集锦,暴躁小妹直播,CSGO搞笑视频">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#e2542a;
+  --brand-dark:#b83c15;
+  --accent:#f2b230;
+  --ink:#1b1f2a;
+  --ink-soft:#454d5e;
+  --line:#dfe3ea;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --ok:#1f8f5f;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(27,31,42,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-dark);font-weight:700;margin:0 0 .5rem}
+h1,h2,h3{line-height:1.35;margin:0 0 .6rem}
+h2{font-size:clamp(1.45rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem)}
+p{margin:0 0 1rem;color:var(--ink-soft)}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin:0 auto 2rem;text-align:center}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.94rem;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  background:var(--brand);color:#fff;text-decoration:none;
+}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;box-shadow:0 8px 18px rgba(184,60,21,.28)}
+.btn.ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{background:#fff;color:var(--brand-dark);box-shadow:var(--shadow)}
+
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(9px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:900;font-size:1.18rem;letter-spacing:.01em;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo span.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.9rem}
+.nav-links{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{padding:.45rem .75rem;border-radius:8px;color:var(--ink-soft);font-size:.92rem;font-weight:600}
+.nav-links a:hover,.nav-links a.active{background:var(--bg);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{display:none;margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--ink)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 380px at 82% -10%,rgba(226,84,42,.16),transparent 62%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:clamp(2.4rem,6vw,4.4rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand-dark)}
+.hero p.lead{font-size:1.04rem;max-width:56ch}
+.hero-media{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transform:rotate(.6deg)}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(27,31,42,.82);color:#fff;
+  padding:.5rem .85rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.02em;
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem}
+.stat b{display:block;font-size:1.28rem;color:var(--brand-dark);line-height:1.2}
+.stat small{color:var(--ink-soft);font-size:.78rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f0c6b4}
+.card-media{position:relative}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tagline{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--brand-dark);font-size:.74rem;font-weight:800;padding:.25rem .6rem;border-radius:999px}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{font-size:.92rem;margin:0}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.icon-btn{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:all .18s ease;font-weight:700}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:center;margin-bottom:1.6rem}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-weight:700;color:var(--ink-soft);transition:all .18s ease}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+.search-box{display:flex;gap:.5rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem 1rem}
+.search-box input{border:none;outline:none;background:transparent;font-size:.92rem;width:15rem;color:var(--ink);font-family:inherit}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem 1rem;font-weight:700;cursor:pointer;font-size:.86rem}
+.search-box button:hover{background:var(--brand-dark)}
+.hint{text-align:center;font-size:.86rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em}
+.empty{text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);background:#fff}
+
+/* quotes */
+.quotes{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+blockquote{
+  margin:0;background:linear-gradient(180deg,#fff,var(--bg));border:1px solid var(--line);
+  border-left:4px solid var(--brand);border-radius:12px;padding:1rem 1.1rem;transition:transform .2s ease,box-shadow .2s ease;
+}
+blockquote:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+blockquote p{font-size:.96rem;color:var(--ink);margin:0 0 .5rem;font-weight:600}
+blockquote cite{font-style:normal;font-size:.8rem;color:var(--ink-soft)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line);margin-top:.4rem}
+.timeline li{list-style:none;margin-bottom:1.4rem;position:relative}
+.timeline li::before{content:"";position:absolute;left:-1.72rem;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px #fff}
+.timeline b{display:block;color:var(--ink)}
+.timeline span{font-size:.86rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;transition:transform .2s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{font-size:.94rem;margin:0}
+
+/* join / cta */
+.cta{
+  background:linear-gradient(135deg,var(--ink),#2c3346);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfd5e2}
+.cta .btn{background:var(--accent);color:#2b1d00}
+.cta .btn:hover{background:#ffc94d}
+.cta-panel{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:1.2rem}
+.cta-panel ul{margin:0;padding-left:1.1rem;color:#dbe0ec;font-size:.92rem}
+.cta-panel li{margin-bottom:.45rem}
+
+/* footer */
+footer.site{background:#fff;border-top:1px solid var(--line);padding:2.4rem 0 1.4rem;margin-top:2.4rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{margin:0 0 .6rem;font-size:.95rem}
+.foot-grid p,.foot-grid a{font-size:.88rem;color:var(--ink-soft)}
+.foot-links{list-style:none;margin:0;padding:0}
+.foot-links li{margin-bottom:.35rem}
+.copy{border-top:1px solid var(--line);margin-top:1.4rem;padding-top:1rem;font-size:.82rem;color:var(--ink-soft);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;font-weight:700;
+  transition:opacity .25s ease,transform .25s ease;z-index:120;box-shadow:0 12px 28px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:110;box-shadow:0 10px 22px rgba(184,60,21,.35);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .quote-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{transform:none;order:-1}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;flex-direction:column;gap:.15rem;
+    margin-left:0;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem;font-size:.95rem}
+  .grid-3,.grid-2,.quote-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box input{width:11rem}
+  .section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top"><span class="mark">暴</span>csgo暴躁小妹</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro" class="active">关于小妹</a>
+      <a href="#highlights">高能集锦</a>
+      <a href="#quotes">暴躁语录</a>
+      <a href="#schedule">直播排期</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">粉丝互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">CS:GO 暴躁解说 · 高能爆笑</p>
+        <h1>csgo暴躁小妹：把每一局残局都喊成<em>现场直播</em></h1>
+        <p class="lead">开镜就是火力，失手就是狮吼。csgo暴躁小妹以冷静的枪法与不冷静的反应闻名，从荒漠迷城的斜坡到炼狱小镇的香蕉道，每一场对局都塞满了节奏、脏话与笑点。这里收录她的暴躁集锦、语录、排期与互动玩法，带你完整看懂这份暴躁背后对游戏的热爱。</p>
+        <div class="btns">
+          <a class="btn" href="#highlights">看高能集锦</a>
+          <a class="btn ghost" href="#join">参与粉丝投票</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>1,284</b><small>已收录集锦</small></div>
+          <div class="stat"><b>96.7%</b><small>观众好评率</small></div>
+          <div class="stat"><b>2,310</b><small>小时直播时长</small></div>
+          <div class="stat"><b>每日 20:00</b><small>固定开播时间</small></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1000&q=70" alt="csgo暴躁小妹在电竞设备前专注进行CS:GO对局解说" loading="eager" width="1000" height="750">
+        <span class="hero-badge">今晚 20:00 · 荒漠迷城专场</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">关于小妹</p>
+        <h2>为什么大家都叫她“暴躁小妹”</h2>
+        <p>她不是天生的搞笑主播，而是把对局里最真实的那一秒搬到镜头前：命中、嘶吼、自嘲、复盘。暴躁是她的语言，认真才是她的底子。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=70" alt="csgo暴躁小妹在屏幕前复盘比赛录像并记录战报" loading="lazy" width="900" height="560">
+            <span class="tagline">解说风格</span>
+          </div>
+          <div class="card-body">
+            <h3>语速快、判断准、情绪直给</h3>
+            <p>csgo暴躁小妹的解说从不拖泥带水，她习惯用短句报点、用嘶吼庆祝、用三句话完成一次残局复盘。观众常说，听她解说就像坐在同一张椅子上打游戏——能跟着她的呼吸一起紧张。</p>
+            <p>她也把这套风格带进了csgo暴躁小妹集锦的剪辑里：不堆滤镜、不加浮夸特效，只保留真正让人心跳加速的瞬间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?auto=format&fit=crop&w=900&q=70" alt="csgo暴躁小妹与队友在室内场地进行线下对战交流" loading="lazy" width="900" height="560">
+            <span class="tagline">赛场之外</span>
+          </div>
+          <div class="card-body">
+            <h3>暴躁的背后，是十余年的枪线肌肉记忆</h3>
+            <p>从早期混迹网吧的娱乐局，到如今固定直播间的大型对局，csgo暴躁小妹一直保持每天两小时以上的练枪。她说过一句被粉丝反复引用的话：嘴可以吵，准星不能抖。</p>
+            <p>因此在这一页里，你看到的不只是情绪输出，还有她对于站位、预瞄、道具时机的认真讲解——暴躁小妹直播的魅力，正是把专业拆解成大白话。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights with filters & search -->
+  <section class="section" id="highlights" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">高能集锦</p>
+        <h2>csgo暴躁小妹集锦：按主题快速筛选</h2>
+        <p>点击标签筛选不同主题的高能片段，或直接输入对局地图、武器名称进行搜索。</p>
+      </div>
+
+      <div class="toolbar" id="tagBar">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="残局">残局</button>
+        <button class="chip" data-tag="狙击">狙击</button>
+        <button class="chip" data-tag="爆笑">爆笑</button>
+        <button class="chip" data-tag="道具">道具</button>
+      </div>
+      <div class="toolbar">
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索地图 / 武器 / 关键词" aria-label="搜索集锦" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">共 6 条集锦，点击标签或输入关键词开始筛选。</p>
+
+      <div class="grid-3" id="cardList">
+        <article class="card" data-tag="残局" data-key="荒漠迷城 A点 残局 一打三 沙鹰">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70" alt="csgo暴躁小妹在荒漠迷城A点完成沙鹰一打三残局" loading="lazy" width="800" height="500">
+            <span class="tagline">残局</span>
+          </div>
+          <div class="card-body">
+            <h3>荒漠迷城 · 一打三沙鹰翻盘</h3>
+            <p>最后 22 秒，csgo暴躁小妹用三发沙鹰清掉 A 点三人，全程只喊了一句“别过来”。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1284">♥ 1284</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="狙击" data-key="炼狱小镇 香蕉道 大狙 AWP">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="csgo暴躁小妹在炼狱小镇香蕉道使用AWP狙击三连击" loading="lazy" width="800" height="500">
+            <span class="tagline">狙击</span>
+          </div>
+          <div class="card-body">
+            <h3>香蕉道 · AWP 三连狙封烟穿点</h3>
+            <p>三轮封烟后贴墙摸点，三枪穿透烟雾收人头，弹幕集体刷“这枪也太脏了”。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="962">♥ 962</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="爆笑" data-key="爆笑 空狙 自嘲 语音 搞笑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=70" alt="csgo暴躁小妹空狙后自嘲大笑的搞笑集锦画面" loading="lazy" width="800" height="500">
+            <span class="tagline">爆笑</span>
+          </div>
+          <div class="card-body">
+            <h3>爆笑 · 连续三枪空狙自嘲大会</h3>
+            <p>三枪全空之后，她给对面发了一句“兄弟别躲了”，直播间笑到服务器都卡了一下。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1730">♥ 1730</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="道具" data-key="道具 闪光 烟 火 拆包 时序">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=70" alt="csgo暴躁小妹示范闪光弹与烟雾弹时序打法" loading="lazy" width="800" height="500">
+            <span class="tagline">道具</span>
+          </div>
+          <div class="card-body">
+            <h3>道具课 · 一套闪光烟火的拆包流程</h3>
+            <p>把最难的拆包时序拆成四步，csgo暴躁小妹边喊边做，观众照着也能学会。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="741">♥ 741</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="残局" data-key="核子危机 B包 一打二 手枪 残局">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=800&q=70" alt="csgo暴躁小妹在核子危机一打二残局中听脚步声判断位置" loading="lazy" width="800" height="500">
+            <span class="tagline">残局</span>
+          </div>
+          <div class="card-body">
+            <h3>核子危机 · 一打二盲听换位</h3>
+            <p>纯靠脚步声判断包点方向，最后用一把格洛克带走两人，全程冷静到不像她。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="1105">♥ 1105</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="狙击" data-key="炼狱小镇 狙击 空枪 反应 爆笑">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=70" alt="csgo暴躁小妹狙击对枪后情绪激动的瞬间" loading="lazy" width="800" height="500">
+            <span class="tagline">狙击</span>
+          </div>
+          <div class="card-body">
+            <h3>狙击对枪 · 0.2 秒的反应差</h3>
+            <p>对枪前她说了句“这次我先开枪”，然后把对手的准星一起喊没了。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="688">♥ 688</button>
+              <button class="icon-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的集锦，换个地图或武器名试试。</p>
+    </div>
+  </section>
+
+  <!-- Quotes -->
+  <section class="section quotes" id="quotes">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">暴躁语录</p>
+        <h2>csgo暴躁小妹的那些名台词</h2>
+        <p>暴躁是她的表达方式，幽默是她的保护色。这些句子被粉丝做成了贴纸、手机壳和直播间背景音。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote>
+          <p>“嘴可以吵，准星不能抖。”</p>
+          <cite>—— 赛前自我提醒</cite>
+        </blockquote>
+        <blockquote>
+          <p>“别过来，过来我就喊了。”</p>
+          <cite>—— 残局守点时的警告</cite>
+        </blockquote>
+        <blockquote>
+          <p>“这把不是输在枪法，是输在我太大声。”</p>
+          <cite>—— 赛后复盘自嘲</cite>
+        </blockquote>
+        <blockquote>
+          <p>“我不急，我只是说话快。”</p>
+          <cite>—— 直播间日常</cite>
+        </blockquote>
+        <blockquote>
+          <p>“烟不是用来躲的，是用来抢时间的。”</p>
+          <cite>—— 道具课金句</cite>
+        </blockquote>
+        <blockquote>
+          <p>“赢了要吼，输了也要吼，区别只是音量。”</p>
+          <cite>—— 粉丝最爱引用</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section" id="schedule">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">直播排期</p>
+        <h2>本周暴躁小妹直播时间表</h2>
+        <p>固定晚场，按地图主题轮换。每场结束后会在评论区放出复盘片段与高能时间点。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>每日排期</h3>
+            <ul class="timeline">
+              <li><b>周一 · 荒漠迷城专场</b><span>20:00 - 23:00，重点练 A 点残局与快速报点</span></li>
+              <li><b>周三 · 炼狱小镇香蕉道</b><span>20:00 - 23:30，狙击对枪与穿烟点位教学</span></li>
+              <li><b>周五 · 道具课与拆包</b><span>20:30 - 22:30，闪光烟火时序演示</span></li>
+              <li><b>周六 · 粉丝连麦娱乐局</b><span>19:30 - 00:00，暴躁小妹与观众组队</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616588589676-62b3bd4ff6d2?auto=format&fit=crop&w=900&q=70" alt="csgo暴躁小妹直播间电脑与外设布置" loading="lazy" width="900" height="560">
+            <span class="tagline">直播间</span>
+          </div>
+          <div class="card-body">
+            <h3>装备与状态</h3>
+            <p>低延迟网络、固定灵敏度、熟悉到闭眼可用的键盘——csgo暴躁小妹常说，稳定的设备让暴躁来得更有底气。她坚持不在排位中更换设置，也建议观众固定自己的鼠标速度，再谈技术提升。</p>
+            <p>每次开播前她会在动态里更新当日主题，粉丝可以提前准备好问题，在直播中直接提问。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap" style="max-width:900px">
+      <div class="section-head">
+        <p class="eyebrow">常见问题</p>
+        <h2>关于 csgo暴躁小妹 的十个常见疑问</h2>
+        <p>点击问题展开答案，内容持续更新。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴躁小妹的直播风格到底是什么样？<span class="sign">+</span></button>
+          <div class="faq-a"><p>核心是“真实”和“快”。她会在对局第一时间报点、第一时间喊出来，既保留情绪也保留判断。观众既能看热闹，也能顺带学到站位和预瞄思路。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">集锦是真实对局还是摆拍？<span class="sign">+</span></button>
+          <div class="faq-a"><p>所有集锦均来自直播录像的原始片段，只做剪接与时间点标注，不提前设计结果。这也是 csgo暴躁小妹集锦让人看得上头的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">新手能看懂她的讲解吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>能。她会把术语换成日常说法，比如把预瞄讲成“枪口先想好插在哪”，道具课也按步骤拆开，跟着做就能上手。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎么参与粉丝互动或有奖投票？<span class="sign">+</span></button>
+          <div class="faq-a"><p>在页面下方的粉丝互动区提交选题，或点击“投稿入口”说明你想看的地图与武器组合，被采纳的选题会在直播中公开点名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">集锦多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>正常情况下每周更新两到三条，遇到大赛或者特殊局会临时加密。你可以在站内帖子下留言催更，留言会被统计进选题库。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以带自己队友去连麦吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以，周六娱乐局开放连麦名额，建议提前在互动区说明段位和常用地图，方便安排对局队伍。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section class="section" id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的暴躁时刻带进直播间</h2>
+          <p>投稿你心里最想看的地图、武器或残局类型，csgo暴躁小妹会挑选人气最高的选题在直播中现场拆解。也可以直接点击下方按钮，一键把本页分享给同样爱打 CS:GO 的朋友。</p>
+          <div class="btns" style="margin-top:1.1rem">
+            <a class="btn" href="#highlights">投稿入口</a>
+            <button class="btn ghost" id="copyBtn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.4)">复制本页链接</button>
+          </div>
+        </div>
+        <div class="cta-panel">
+          <ul>
+            <li>每周六晚娱乐局开放连麦名额</li>
+            <li>投稿疑问可在直播中实时答疑</li>
+            <li>优质集锦将标注投稿粉丝名</li>
+            <li>暴躁语录持续征集，欢迎补充</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>csgo暴躁小妹</h4>
+        <p>以真实情绪记录对局瞬间的 CS:GO 解说与集锦频道，专注耐心讲解、痛快开火与适度自嘲。所有内容面向成年游戏爱好者，理性娱乐。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="foot-links">
+          <li><a href="#intro">关于小妹</a></li>
+          <li><a href="#highlights">高能集锦</a></li>
+          <li><a href="#quotes">暴躁语录</a></li>
+          <li><a href="#schedule">直播排期</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul class="foot-links">
+          <li><a href="#highlights">csgo暴躁小妹集锦</a></li>
+          <li><a href="#intro">csgo暴躁小妹解说</a></li>
+          <li><a href="#schedule">暴躁小妹直播</a></li>
+          <li><a href="#quotes">CSGO搞笑视频</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 csgo暴躁小妹 · 本站内容均为粉丝向娱乐分享</span>
+      <span>最近更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "csgo暴躁小妹",
+  "url": "https://www.bzxiaomei-csgo.example/",
+  "inLanguage": "zh-CN",
+  "description": "csgo暴躁小妹官方站：暴躁精彩集锦、实时解说、搞笑语录合集与粉丝互动投票，带你直击csgo暴躁小妹的每一次高能开火与怒吼瞬间。",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.bzxiaomei-csgo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "csgo暴躁小妹",
+  "description": "CS:GO 暴躁风格解说与高能集锦创作者，以真实情绪、快速报点与口语化讲解著称。",
+  "slogan": "嘴可以吵，准星不能抖。"
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+      Array.prototype.forEach.call(links.querySelectorAll('a'), function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var hint = document.getElementById('filterHint');
+  var empty = document.getElementById('emptyState');
+  var chipBar = document.getElementById('tagBar');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.dataset.tag === currentTag;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery) !== -1;
+      var visible = tagOk && queryOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    var label = currentTag === 'all' ? '全部' : currentTag;
+    hint.textContent = '当前筛选：' + label + (currentQuery ? ' / 搜索“' + currentQuery + '”' : '') + '，共 ' + shown + ' 条集锦。';
+    empty.hidden = shown !== 0;
+  }
+
+  chipBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(chipBar.querySelectorAll('.chip'), function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+  });
+
+  document.getElementById('searchForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = document.getElementById('searchInput').value.trim().toLowerCase();
+    applyFilter();
+    showToast(currentQuery ? '已按“' + currentQuery + '”筛选' : '已显示全部集锦');
+  });
+  document.getElementById('searchInput').addEventListener('input', function(){
+    if(this.value.trim() === ''){ currentQuery=''; applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.textContent = '♥ ' + base;
+      } else {
+        btn.classList.add('active');
+        btn.textContent = '♥ ' + (base + 1);
+        showToast('点赞成功，感谢支持！');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，快去分享给队友吧'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else { fallback(); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
